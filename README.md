@@ -113,10 +113,12 @@ graph TD
   * **Geospatial & Geopolitical Disambiguation:** Compares explicit geopolitical profile metadata against numerical bounding-box coordinate classification ($[\text{Longitude}_{\min}, \text{Longitude}_{\max}] \times [\text{Latitude}_{\min}, \text{Latitude}_{\max}]$), demonstrating the statistical divergence between self-reported country tags and raw geographical sensor coordinates.
 * **Telemetry & Monitoring:** Interfaced with native YARN and HDFS web dashboards to monitor physical cluster metrics, including memory allocation, live DataNode health, and distributed block replication factors.
 
-### 3. Classic Algorithms, Symbolic Calculus & Domain State Machines (`JavaExercises`)
+### 3. Classic Algorithms, Symbolic Calculus & Domain State Machines (`JavaExercises` & `SimpleProjects`)
+* **Iterative Matrix Linear Algebra Engine:** Implements an encapsulated, object-oriented `Matrix` data structure executing iterative compound operations ($\mathbf{M}_1 \circ \mathbf{M}_2$ repeatedly applied $n$ times) with rigorous dimensional compatibility checks across addition, subtraction, and multiplication.
+* **Discrete Spatial Grid Proximity Scanners:** Evaluates 2D discrete character grids ($M \times N$) using an 8-connected Moore neighborhood kernel to compute surrounding explosive mine densities for interactive grid games.
+* **Automated Vending Machine Networks & Retail State Machines:** Models multi-unit automated kiosks and hierarchical e-commerce platforms (managing SKU inventories, `HashMap` product catalogs, customer wallets, and transactional purchasing pipelines).
 * **Symbolic Calculus & Expression Canonicalization:** Accepts polynomial expressions and computes indefinite symbolic integrals, simplifying coefficients, eliminating degenerate terms, and normalizing descending exponent ordering.
 * **Deterministic Syntax Parsing:** Employs linear-time stack evaluation algorithms to identify maximal valid contiguous balanced bracket prefixes under strict FILO nesting constraints.
-* **Transactional State Machines:** Implements command-driven retail state machines and multi-unit vending networks modeling volumetric storage quotas, SKU inventories, customer wallets, and dynamic discount matrices.
 
 ---
 
